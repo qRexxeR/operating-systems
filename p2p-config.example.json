@@ -1,0 +1,6 @@
+{
+  "name": "Алиса",
+  "host": "auto",
+  "tcp_port": 0,
+  "discovery_port": 45837
+}
